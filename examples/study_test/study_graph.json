@@ -1,0 +1,52 @@
+{
+  "nodes": {
+    "Deforestation": "Deforestation",
+    "carbon capture": "carbon capture",
+    "Higher CO2 levels": "Higher CO2 levels",
+    "global warming": "global warming",
+    "Climate change": "Climate change",
+    "rising sea levels": "rising sea levels",
+    "Coastal flooding damages infrastructure": "Coastal flooding damages infrastructure",
+    "population displacement": "population displacement",
+    "Coastal flooding": "Coastal flooding",
+    "infrastructure and causes population displacement": "infrastructure and causes population displacement"
+  },
+  "variants": {},
+  "edges": [
+    [
+      "Deforestation",
+      "carbon capture",
+      {
+        "weight": 0.8
+      }
+    ],
+    [
+      "Higher CO2 levels",
+      "global warming",
+      {
+        "weight": 0.8
+      }
+    ],
+    [
+      "Climate change",
+      "rising sea levels",
+      {
+        "weight": 0.8
+      }
+    ],
+    [
+      "Coastal flooding damages infrastructure",
+      "population displacement",
+      {
+        "weight": 0.8
+      }
+    ],
+    [
+      "Coastal flooding",
+      "infrastructure and causes population displacement",
+      {
+        "weight": 0.8
+      }
+    ]
+  ]
+}

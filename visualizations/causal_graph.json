@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "Climate change",
+      "label": "Climate change",
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "rising sea levels",
+      "label": "rising sea levels",
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "Deforestation",
+      "label": "Deforestation",
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "carbon capture",
+      "label": "carbon capture",
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "Higher CO2 levels",
+      "label": "Higher CO2 levels",
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "global warming",
+      "label": "global warming",
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "Coastal flooding damages infrastructure",
+      "label": "Coastal flooding damages infrastructure",
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "population displacement",
+      "label": "population displacement",
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "Coastal flooding",
+      "label": "Coastal flooding",
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "infrastructure",
+      "label": "infrastructure",
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "Climate policies",
+      "label": "Climate policies",
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "emissions",
+      "label": "emissions",
+      "in_degree": 1,
+      "out_degree": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "Climate change",
+      "target": "rising sea levels",
+      "weight": 0.8
+    },
+    {
+      "source": "Deforestation",
+      "target": "carbon capture",
+      "weight": 0.8
+    },
+    {
+      "source": "Higher CO2 levels",
+      "target": "global warming",
+      "weight": 0.8
+    },
+    {
+      "source": "Coastal flooding damages infrastructure",
+      "target": "population displacement",
+      "weight": 0.8
+    },
+    {
+      "source": "Coastal flooding",
+      "target": "infrastructure",
+      "weight": 0.8
+    },
+    {
+      "source": "Climate policies",
+      "target": "emissions",
+      "weight": 0.8
+    }
+  ],
+  "metadata": {
+    "title": "\u56e0\u679c\u77e5\u8bc6\u56fe\u8c31",
+    "node_count": 12,
+    "edge_count": 6
+  }
+}
